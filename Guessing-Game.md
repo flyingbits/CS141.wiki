@@ -1,5 +1,7 @@
 Lab 1 - Guessing Game
+
 Authors: Jamison Schmidt
+
 Date Completed: 1/9/2024
 
 This was the first lab that the class was given. Because we had not spent much time studying the textbook by this time, this project was mainly for review.
